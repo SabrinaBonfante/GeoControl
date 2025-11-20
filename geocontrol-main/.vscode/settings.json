@@ -1,0 +1,10 @@
+{
+  "jest.runMode": "on-demand",
+  "workbench.colorTheme": "Night Owl (No Italics)",
+  "github.copilot.enable": {
+    "*": true,
+    "plaintext": false,
+    "markdown": false,
+    "scminput": false
+  }
+}
